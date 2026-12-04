@@ -1,0 +1,7 @@
+{
+  "name": "portfolio-web-build",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix web run build && go build -o bin/ ./cmd/portfolio"
+  }
+}
