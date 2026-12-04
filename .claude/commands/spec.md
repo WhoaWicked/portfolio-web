@@ -1,7 +1,7 @@
 ---
 description: Create a feature spec file and branch from a short idea
 argument-hint: "[Short feature description]"
-allowed-tools: Read, Write, Glob, Bash(git switch:*), Bash(git status:*)
+allowed-tools: Read, Write, Glob, Bash(git switch:*), Bash(git status:*), Bash(git branch:*)
 ---
 
 You are helping to spin up a new feature spec for this application, from a short idea provided in the user input below. Always adhere to any rules or requirements set out in any CLAUDE.md files when responding.
@@ -59,8 +59,10 @@ Create a markdown spec document that Plan mode can use directly and save it in t
 Write the spec in Thai. Keep technical terms, file paths, and code identifiers in English.
 
 Fill the `ownership:` line in the spec according to CLAUDE.md:
-- ✍️ developer implements: if the feature touches internal/github/, web/src/components/ or web/src/hooks/
+- ✍️ developer implements: if the feature touches internal/github/, web/src/components/ or web/src/hooks/,
+  or implements GitHub fetching, caching, TTL, timeout or fallback logic — wherever that code lives.
 - 🤖 AI may implement: setup, config, embed wiring, styles, Dockerfile, CI
+- If a feature touches a path not covered above, ask the user before deciding.
 - If a feature mixes both, list which parts belong to each.
 
 ## Step 5. Final output to the user
